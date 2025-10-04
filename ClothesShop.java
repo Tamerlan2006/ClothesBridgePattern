@@ -1,3 +1,3 @@
-public interface ClothesShop {
-    void makeClothes();
-}
+    public interface ClothesShop {
+        void makeClothes();
+    }
